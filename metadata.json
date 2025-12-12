@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Vision Voice",
+  "description": "An AI-powered accessibility assistant for the visually impaired, offering OCR, scene description, and safety tips using Gemini 3 Pro.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
